@@ -1,4 +1,4 @@
-<!-- PLUGIN ĐO & LÀM TRÒN ĐIỂM CẮT DÂY LED NEON 2.5CM (KHÓA BẤT BIẾN 100% THEO TỶ LỆ THỰC TẾ) -->
+// PLUGIN ĐO & LÀM TRÒN ĐIỂM CẮT DÂY LED NEON 2.5CM (KHÓA BẤT BIẾN 100% THEO TỶ LỆ THỰC TẾ)
 window.addEventListener('load', function() {
   var oldMeter = document.getElementById('neon-length-meter-box');
   if (oldMeter) oldMeter.remove();
@@ -591,7 +591,7 @@ updateLengthMeter();
 syncTopDimBoxFromMeter();
 updateLengthMeter();
 });
-<!-- PLUGIN 2: TẠO LINE LÕI GIỮA CHỮ (CHẠY TỨC THÌ 0.05S + GIỮ CHẤM TRÒN CHỮ i + BẢNG THÔNG SỐ GÓC TRÁI) -->
+// PLUGIN 2: TẠO LINE LÕI GIỮA CHỮ (CHẠY TỨC THÌ 0.05S + GIỮ CHẤM TRÒN CHỮ i + BẢNG THÔNG SỐ GÓC TRÁI) -->
 (function() {
   if (!window.StudioCore) return;
   var topSlot = document.getElementById('top-plugin-slot');
@@ -1551,7 +1551,7 @@ this.blur();
 runCreateNeonLine();
 };
 })();
-<!-- PLUGIN 3: LÀM MƯỢT & TỐI ƯU NODE LINE ĐỘC LẬP (GIỮ SÁNG CHẾ ĐỘ + LƯU CẤU HÌNH TỪNG CHẾ ĐỘ) -->
+ // PLUGIN 3: LÀM MƯỢT & TỐI ƯU NODE LINE ĐỘC LẬP (GIỮ SÁNG CHẾ ĐỘ + LƯU CẤU HÌNH TỪNG CHẾ ĐỘ) 
 (function() {
   if (!window.StudioCore) return;
   var topSlot = document.getElementById('top-plugin-slot');
