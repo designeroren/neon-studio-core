@@ -586,6 +586,7 @@ if (window.StudioCore && StudioCore.utils && typeof StudioCore.utils.on === 'fun
   StudioCore.utils.on('partsChanged', syncAllMeterUI);
   StudioCore.utils.on('partsMoving', syncAllMeterUI);
   StudioCore.utils.on('selectChanged', syncAllMeterUI);
+  StudioCore.utils.on('canvasRendered', syncAllMeterUI);
 }
 updateLengthMeter();
 syncTopDimBoxFromMeter();
