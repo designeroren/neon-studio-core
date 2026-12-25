@@ -1,0 +1,27 @@
+  #neon-studio { position: fixed; inset: 0; width: 100vw; height: 100vh; z-index: 999999; display: flex; flex-direction: column; margin: 0; font-family: 'Segoe UI', sans-serif; color: #333; background: #111; }
+  .studio-bar { background: #1e1e1e; color: #fff; padding: 9px 16px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; border-bottom: 1px solid #333; min-height: 46px; }
+  .project-tabs-bar { background: #151515; padding: 5px 16px; display: flex; align-items: center; gap: 8px; border-bottom: 1px solid #2a2a2a; flex-wrap: wrap; min-height: 32px; }
+  .proj-tab { background: #2b2b2b; color: #ccc; border: 1px solid #444; padding: 3px 10px; border-radius: 4px; font-size: 12px; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; }
+  .proj-tab.active { background: #007acc; color: #fff; border-color: #38bdf8; font-weight: bold; }
+  .studio-workspace { position: relative; flex: 1; background: #111; width: 100%; height: auto; min-height: 0; overflow: hidden; }
+  canvas#studio-canvas { width: 100%; height: 100%; display: block; background-image: radial-gradient(#2a2a2a 1px, transparent 1px); background-size: 20px 20px; }
+  .studio-tools { background: #f4f4f4; padding: 9px 16px; border-top: 1px solid #ddd; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; }
+  .tool-group { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+  .s-dot { width: 26px; height: 26px; border-radius: 50%; cursor: pointer; border: 2px solid #fff; box-shadow: 0 2px 4px rgba(0,0,0,0.3); transition: 0.15s; }
+  .s-dot:hover { transform: scale(1.15); }
+  .btn-studio { padding: 7px 11px; border: none; border-radius: 5px; font-weight: 600; font-size: 12.5px; cursor: pointer; color: #fff; display: inline-flex; align-items: center; gap: 4px; }
+  .btn-studio:disabled { opacity: 0.45; cursor: not-allowed; }
+  .status-badge { background: #2b2b2b; color: #00e5ff; padding: 5px 9px; border-radius: 4px; font-size: 12px; font-weight: bold; }
+  /* Cho phép thanh công cụ trên tự động xuống hàng gọn gàng và thu gọn khoảng cách nút */
+#top-plugin-slot {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  gap: 4px !important;
+  max-width: 100% !important;
+}
+
+#top-plugin-slot .btn-studio {
+  padding: 3px 6px !important;
+  font-size: 11.5px !important;
+}
