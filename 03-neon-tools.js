@@ -522,6 +522,7 @@ applyCustomBtn.click();
 };
   // Tự động đồng bộ luôn ô kích thước Dài x Rộng (#studio-dim-box) trên thanh trên cùng
   function syncTopDimBoxFromMeter() {
+    return;
     var dimBox = document.getElementById('studio-dim-box');
     if (!dimBox) return;
     var inputs = dimBox.querySelectorAll('input[type="number"]');
